@@ -17,7 +17,9 @@ description: Nick Weber — Observability and Site Reliability Engineering.
 	Download PDF
 </a>
 
-# Observability & Site Reliability Engineer
+# Observability & Site Reliability Engineer:
+
+Engineer III with experience in Python, Go, SQL, Git, AWS, Google Cloud, Kubernetes, Docker, GitHub Actions, data pipelines, API-based tooling, and production incident support. Built and maintained systems handling large-scale logging, observability, and dataset publishing workflows.
 
 ## Skills:
 
@@ -104,15 +106,10 @@ description: Nick Weber — Observability and Site Reliability Engineering.
   programmatically.
 
 ## Education:
-
 ### Certificate in Geographic Information Systems — Community College of Philadelphia
-
 **2015**
-
 ### BA: Major - Philosophy, Minor - Cognitive Science — University at Albany, SUNY
-
 **2009**
-
 <h2 class="print-hide">Elsewhere:</h2>
 
 {% set socialOnly = ["github", "linkedin", "email"] %}
