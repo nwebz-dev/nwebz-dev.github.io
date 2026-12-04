@@ -19,7 +19,7 @@ description: Nick Weber — Observability and Site Reliability Engineering.
 
 # Observability & Site Reliability Engineer:
 
-Engineer III with experience in Python, Go, SQL, Git, AWS, Google Cloud, Kubernetes, Docker, GitHub Actions, data pipelines, API-based tooling, and production incident support. Built and maintained systems handling large-scale logging, observability, and dataset publishing workflows.
+Engineer III with experience in Python, Go, SQL, Git, AWS, Google Cloud, Kubernetes, Docker, GitHub Actions, data pipelines, API-based tooling, and production incident support. Ran Elasticsearch and Kibana platforms at enterprise scale. Built and maintained systems handling large-scale logging, observability, and dataset publishing workflows.
 
 ## Skills:
 
@@ -49,8 +49,8 @@ Engineer III with experience in Python, Go, SQL, Git, AWS, Google Cloud, Kuberne
   migration for Elasticsearch data nodes.
 - Shared a 24/7 on-call rotation across 12 engineers, handling production
   incidents and support for tenant teams.
-- Supported tenant teams in Kibana: writing KQL queries in Discover, building
-  dashboards and visualizations, and setting up alerting rules and connectors.
+- Supported tenant teams in Kibana, helping them write KQL queries in Discover
+  and set up alerting rules and Watcher jobs on log data.
 - Built custom Ansible modules for gathering individual Kubernetes deployment
   information.
 - Contributed to migrating CI/CD pipelines from Concourse to GitHub Actions.
@@ -60,17 +60,18 @@ Engineer III with experience in Python, Go, SQL, Git, AWS, Google Cloud, Kuberne
 
 - Owned system administration for 12 distinct ELK clusters running on a
   self-hosted instance of [ECE](https://www.elastic.co/ece/), which averaged ~12 TB of daily ingest.
-  - Performed version upgrades and blue-green migrations for all deployments.
+  - Performed version upgrades and blue-green migrations for all deployments,
+    including migrating Kibana dashboards and visualizations.
   - Patched security vulnerabilities, including Log4j.
   - Managed user access and role-based access control.
   - Configured SSO endpoints.
   - Troubleshot search latency and cluster performance degradation.
   - Maintained Logstash filters for log transformation.
-  - Ran day-to-day cluster operations from Kibana: Dev Tools console, Stack
-    Monitoring, and Stack Management for ILM policies and index templates.
-  - Built Kibana dashboards and visualizations, and configured alerting rules
-    for log-based monitoring.
-  - Used Discover and KQL to troubleshoot ingest and search issues.
+  - Ran day-to-day cluster operations from the Kibana Dev Tools console and
+    Stack Monitoring, and managed ILM policies and index templates.
+  - Built dashboards in Kibana Lens.
+  - Configured Kibana machine learning anomaly detection jobs to identify
+    unusual latency and ingest volume rates.
 - Presented monthly ECE platform metrics with Grafana, Prometheus, and Splunk to management for internal SysQ (systemic quality) meetings.
 - Resolved on-call production issues for both ECE and Splunk platforms, as well as ongoing daily support.
 - Provided EDA (exploratory data analysis) on speed-test data from the Internet
