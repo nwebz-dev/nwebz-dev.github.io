@@ -25,7 +25,7 @@ Engineer III with experience in Python, Go, SQL, Git, AWS, Google Cloud, Kuberne
 
 - **Linux** — System Administration
 - **Languages** — Python, Bash, Go, SQL
-- **Observability** — ELK, Splunk, Prometheus, Grafana, OTEL
+- **Observability** — ELK (Elasticsearch, Logstash, Kibana), Splunk, Prometheus, Grafana, OTEL
 - **Cloud** — AWS, Google Cloud
 - **Containers & Orchestration** — Kubernetes, Docker, LXC
 - **CI/CD** — Concourse, GitHub Actions
@@ -49,6 +49,8 @@ Engineer III with experience in Python, Go, SQL, Git, AWS, Google Cloud, Kuberne
   migration for Elasticsearch data nodes.
 - Shared a 24/7 on-call rotation across 12 engineers, handling production
   incidents and support for tenant teams.
+- Supported tenant teams in Kibana: writing KQL queries in Discover, building
+  dashboards and visualizations, and setting up alerting rules and connectors.
 - Built custom Ansible modules for gathering individual Kubernetes deployment
   information.
 - Contributed to migrating CI/CD pipelines from Concourse to GitHub Actions.
@@ -64,6 +66,11 @@ Engineer III with experience in Python, Go, SQL, Git, AWS, Google Cloud, Kuberne
   - Configured SSO endpoints.
   - Troubleshot search latency and cluster performance degradation.
   - Maintained Logstash filters for log transformation.
+  - Ran day-to-day cluster operations from Kibana: Dev Tools console, Stack
+    Monitoring, and Stack Management for ILM policies and index templates.
+  - Built Kibana dashboards and visualizations, and configured alerting rules
+    for log-based monitoring.
+  - Used Discover and KQL to troubleshoot ingest and search issues.
 - Presented monthly ECE platform metrics with Grafana, Prometheus, and Splunk to management for internal SysQ (systemic quality) meetings.
 - Resolved on-call production issues for both ECE and Splunk platforms, as well as ongoing daily support.
 - Provided EDA (exploratory data analysis) on speed-test data from the Internet
